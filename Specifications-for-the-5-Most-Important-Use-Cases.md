@@ -5,7 +5,7 @@ Use Case 3: Confirm Order by Notification System
 Use Case 4: Browse Artworks
 
 ## Author: Mohamed Ryad Ammar
-**Requirement 1.3 **
+**Requirement 1.3**
 
 The online art gallery system shall provide the ability for the users to log in with their username and password or log out of their profile.
 
