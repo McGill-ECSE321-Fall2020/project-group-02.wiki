@@ -1,7 +1,5 @@
 Use Case 2: Upload Artwork
 
-Use Case 3: Confirm Order by Notification System
-
 Use Case 4: Browse Artworks
 
 ## Author: Mohamed Ryad Ammar
@@ -11,14 +9,14 @@ The online art gallery system shall provide the ability for the users to log in 
 
 **Basic Path** 
 1. User navigates to the online gallery web-site and is welcomed with a login window.
-2. User inputs his/her correct username and password.
-3. Online gallery system redirects the user to the main page of the web-site.
-4. When done, User logs out of his profile.
+2. The User inputs his/her correct username and password.
+3. Online gallery system redirects the user to the main page of the website.
+4. When done, the User logs out of his profile.
 
 **Exception Path** 
 * 2.a User inputs an incorrect username and password and is prompted with a message stating that his/her credentials are invalid and the online gallery system proposes to send a password reset email to the user.
  *  2.a.1 User declines and is redirected to the login page.
- *   2.a.2 User accepts and inputs a valid email address for a password reset, the notification system sends a password reset link is sent to  this address.
+ *   2.a.2 User accepts and inputs a valid email address for a password reset, the notification system sends a password reset link is sent to this address.
    * 2.a.3 User accepts and inputs an invalid email address for a password reset, the notification system does not send an email to this address.
 
 **Requirement 2.3**
@@ -33,10 +31,10 @@ As a customer, I would like the online art gallery system to provide the ability
 
 **Exception Path** 
 1. a. User decides to not buy any art piece and leaves the online art gallery.
-1. b. User inserts wrong credit card credentials and an error occurs.
+1. b. The user inserts wrong credit card credentials and an error occurs.
 1. b. 1. User tries to reenter the card credentials.
 1. b. 2. User contacts bank to verify if there is any issue with his/her account.
-1. c. User does not find the desired article in storage.
+1. c. The user does not find the desired article in storage.
 1. c. 1. User visits the website at a later time to check if the art piece came back to the inventory.
 1. c. 2. User contacts the gallery to get more information on the desired article.
 
@@ -70,4 +68,16 @@ The online art gallery system shall provide the ability to upload art pieces by 
 ## Author: Ahmad Siddiqi
 **Requirement 1.5**
 
-The online art system should send an order confirmation within 2 minutes after an order is placed.
+The online art Gallary system should send an order confirmation within 2 minutes after an order is placed.
+
+**Basic Path** 
+1. User navigates to the checkout page and successfully enters their details and pays for their items.
+2. The Notification system collects main elements from the order such as order number, the purchased items, payment method, billing address and the delivery address.
+3. The Notification system then makes an order summary with those details and calculates the total cost of the order.
+4. Lastly, the notification system sends the order summary to the customer to their provided email.
+
+**Exception Path** 
+1. a. User does not enter their email
+1.a.1 A small red text appears under the enter email textbox saying "Email is required"
+1. b. The user enters an invalid email. 
+STILL WORKING ON IT 
