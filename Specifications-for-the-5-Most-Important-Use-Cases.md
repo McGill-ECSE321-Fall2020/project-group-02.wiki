@@ -58,16 +58,10 @@ The online art gallery system shall provide the ability to upload art pieces by 
 2a. User tries to input file(s) with an incompatible type (e.g. a .pdf format for artwork images instead of .png or .jpg)
     2a. 1 Online Gallery System shows an error message that clarifies the format of the file(s) that need(s) to be inputted by the user
 3a. User didn't fill a certain required field (e.g. artwork price) or didn't upload a required file (e.g. artwork image)
-    3a. 1 Online Gallery System shows an error message explaining that all required  
-          fields must be filled by the user.
+    3a. 1 Online Gallery System shows an error message explaining that all required fields must be filled by the user
 4a. Online Gallery System fails to upload the data to the system's server (database)
-    4a. 1 Online Gallery System displays an error message explaining that there was a 
-          network connectivity issue
-          4a. 1a Online Gallery System indicates in the error message that the 
-                 connectivity issue is caused by a problem on the gallery's server's end
-          4a. 1b Online Gallery System indicates in the error message that the 
-                 connectivity issue is caused by a problem on the user's end
-5a. Online Gallery System fails to upload the user's newly added artwork to the 
-    gallery's catalog
-    5a. 1 Online Gallery System waits for a short moment and then tries to upload it 
-          once again till the moment the artwork is successfully displayed
+    4a. 1 Online Gallery System displays an error message explaining that there was a network connectivity issue
+          4a. 1a Online Gallery System indicates in the error message that the connectivity issue is caused by a problem on the gallery's server's end
+          4a. 1b Online Gallery System indicates in the error message that the connectivity issue is caused by a problem on the user's end
+5a. Online Gallery System fails to upload the user's newly added artwork to the gallery's catalog
+    5a. 1 Online Gallery System waits for a short moment and then tries to upload it once again till the moment the artwork is successfully displayed
