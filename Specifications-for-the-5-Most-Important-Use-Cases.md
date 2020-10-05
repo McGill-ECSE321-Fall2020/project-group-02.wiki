@@ -19,7 +19,7 @@ The online art gallery system shall provide the ability for the users to log in 
 3. Online gallery system redirects the user to the main page of the web-site
 4. When done, User logs out of his profile.
 
-**Exception Path**
+**Exception Path** 
 1. User navigates to the online gallery web-site and is welcomed with a login window.
 2. User inputs an incorrect username and password.
 3. User is prompted with a message stating that his/her credentials are invalid and the online gallery system proposes to send a password reset email to the user.
