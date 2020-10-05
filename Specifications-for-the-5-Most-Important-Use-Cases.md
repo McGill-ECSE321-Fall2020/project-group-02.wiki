@@ -48,6 +48,7 @@ As a customer, I would like the online art gallery system to provide the ability
 The online art gallery system shall provide the ability to upload art pieces by the artist on the catalog page so that the artworks can be displayed to the customers.
 
 **Main Success Story** 
+
 1. Registered user chooses the option to upload his artwork to the online gallery by navigating to the "Upload Artwork" page
 2. User chooses the information about his/her artwork (title, description, image, sell price, collection(optional))
 3. User confirms the upload of the artwork to the online gallery by pressing a button on the "Upload Artwork" page
@@ -55,6 +56,7 @@ The online art gallery system shall provide the ability to upload art pieces by 
 5. Online Gallery System updates the gallery system by adding the newly uploaded artwork (by the registered user) to the online gallery's catalog
 
 **Exception Path** 
+
 2. a. User tries to input file(s) with an incompatible type (e.g. a .pdf format for artwork images instead of .png or .jpg)
     2. a. 1 Online Gallery System shows an error message that clarifies the format of the file(s) that need(s) to be inputted by the user
 3. a. User didn't fill a certain required field (e.g. artwork price) or didn't upload a required file (e.g. artwork image)
