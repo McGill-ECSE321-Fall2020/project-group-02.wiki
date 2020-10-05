@@ -4,7 +4,8 @@ Use Case 3: Confirm Order by Notification System
 
 Use Case 4: Browse Artworks
 
-**Requirement 1.3**
+## Author: Mohamed Ryad Ammar
+**Requirement 1.3 **
 
 The online art gallery system shall provide the ability for the users to log in with their username and password or log out of their profile.
 
@@ -15,12 +16,10 @@ The online art gallery system shall provide the ability for the users to log in 
 4. When done, User logs out of his profile.
 
 **Exception Path** 
-1. User navigates to the online gallery web-site and is welcomed with a login window.
-2. User inputs an incorrect username and password.
-3. User is prompted with a message stating that his/her credentials are invalid and the online gallery system proposes to send a password reset email to the user.
-   3.a User declines and is redirected to the login page.
-   3.b User accepts and inputs his email for a password reset.
-
+2.a User inputs an incorrect username and password and is prompted with a message stating that his/her credentials are invalid and the online gallery system proposes to send a password reset email to the user.
+   2.a.1 User declines and is redirected to the login page.
+   2.a.2 User accepts and inputs a valid email address for a password reset, the notification system sends a password reset link is sent to this address.
+   2.a.3 User accepts and inputs an invalid email address for a password reset, the notification system does not send an email to this address.
 
 **Requirement 2.3**
 
