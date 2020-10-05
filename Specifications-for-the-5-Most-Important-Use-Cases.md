@@ -66,3 +66,8 @@ The online art gallery system shall provide the ability to upload art pieces by 
           --4. a. 1. b. Online Gallery System indicates in the error message that the connectivity issue is caused by a problem on the user's network's end
 5. a. Online Gallery System fails to upload the user's newly added artwork to the gallery's online catalog
     --5. a. 1. Online Gallery System waits for a short moment and then tries to upload it once again till the moment the artwork is successfully displayed
+
+## Author: Ahmad Siddiqi
+**Requirement 1.5**
+
+The online art system should send an order confirmation within 2 minutes after an order is placed.
