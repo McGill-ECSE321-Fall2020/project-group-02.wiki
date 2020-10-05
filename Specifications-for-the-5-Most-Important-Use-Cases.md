@@ -1,13 +1,8 @@
-Use Case 1: Buy Artwork
-The customer must be able to buy an artwork that is displayed in the online catalog. The customer can buy the artwork only after logging in if the costumer already has a profile. If not, then he/she must create a profile first in order to log in and to buy the artwork. 
-To be able to buy any artwork, this art piece must be available in the inventory. 
-(to be continued...)
-
 Use Case 2: Sell Artwork
 
 Use Case 3: Confirm Order
 
-Use Case 4: Browse Art Catalog
+Use Case 4: Browse
 
 **Requirement 1.3**
 
@@ -25,3 +20,23 @@ The online art gallery system shall provide the ability for the users to log in 
 3. User is prompted with a message stating that his/her credentials are invalid and the online gallery system proposes to send a password reset email to the user.
    3.a User declines and is redirected to the login page.
    3.b User accepts and inputs his email for a password reset.
+
+
+**Requirement 2.3**
+
+As a customer, I would like the online art gallery system to provide the ability to buy any art pieces showcased in the online art catalog.
+
+**Basic Path** 
+1. User browses through the online catalog.
+2. User chooses the articles to put in the shopping cart.
+3. User navigates to the shopping cart and checks out by entering his/her credit card credentials.
+4. User receives a confirmation email and receives or picks up the order.
+
+**Exception Path** 
+1. a. User decides to not buy any art piece and leaves the online art gallery.
+1. b. User inserts credit card credentials and an error occurs.
+1. b. 1. User tries to reenter the card credentials.
+1. b. 2. User contacts bank to verify if there is any issue with his/her account.
+1. c. User does not find the desired article in storage.
+1. c. 1. Visit the website at a later time to check if the art piece came back to the inventory.
+1. c. 2. Contact the gallery to get more information on the desired article.
