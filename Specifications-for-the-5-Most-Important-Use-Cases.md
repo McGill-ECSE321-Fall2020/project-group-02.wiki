@@ -1,8 +1,8 @@
-Use Case 2: Sell Artwork
+Use Case 2: Upload Artwork
 
-Use Case 3: Confirm Order
+Use Case 3: Confirm Order by Notification System
 
-Use Case 4: Browse
+Use Case 4: Browse Artworks
 
 **Requirement 1.3**
 
@@ -11,7 +11,7 @@ The online art gallery system shall provide the ability for the users to log in 
 **Basic Path** 
 1. User navigates to the online gallery web-site and is welcomed with a login window.
 2. User inputs his/her correct username and password.
-3. Online gallery system redirects the user to the main page of the web-site
+3. Online gallery system redirects the user to the main page of the web-site.
 4. When done, User logs out of his profile.
 
 **Exception Path** 
@@ -34,9 +34,40 @@ As a customer, I would like the online art gallery system to provide the ability
 
 **Exception Path** 
 1. a. User decides to not buy any art piece and leaves the online art gallery.
-1. b. User inserts credit card credentials and an error occurs.
+1. b. User inserts wrong credit card credentials and an error occurs.
 1. b. 1. User tries to reenter the card credentials.
 1. b. 2. User contacts bank to verify if there is any issue with his/her account.
 1. c. User does not find the desired article in storage.
-1. c. 1. Visit the website at a later time to check if the art piece came back to the inventory.
-1. c. 2. Contact the gallery to get more information on the desired article.
+1. c. 1. User visits the website at a later time to check if the art piece came back to the inventory.
+1. c. 2. User contacts the gallery to get more information on the desired article.
+
+
+## Author: Vadim Tuchila
+**Requirement 1.1**
+
+The online art gallery system shall provide the ability to upload art pieces by the artist on the catalog page so that the artworks can be displayed to the customers.
+
+**Main Success Story** 
+1. Registered user chooses the option to upload his artwork to the online gallery by navigating to the "Upload Artwork" page
+2. User chooses the information about his/her artwork (title, description, image, sell price, collection(optional))
+3. User confirms the upload of the artwork to the online gallery by pressing a button on the "Upload Artwork" page
+4. Online Gallery System adds the data inputted by the user (the artwork information) to the online gallery system's server (database)
+5. Online Gallery System updates the gallery system by adding the newly uploaded artwork (by the registered user) to the online gallery's catalog
+
+**Exception Path** 
+2a. User tries to input file(s) with an incompatible type (e.g. a .pdf format for artwork images instead of .png or .jpg)
+    2a. 1 Online Gallery System shows an error message that clarifies the format of the file(s) that need(s) to be inputted by the user
+3a. User didn't fill a certain required field (e.g. artwork price) or didn't upload a required file (e.g. artwork image)
+    3a. 1 Online Gallery System shows an error message explaining that all required  
+          fields must be filled by the user.
+4a. Online Gallery System fails to upload the data to the system's server (database)
+    4a. 1 Online Gallery System displays an error message explaining that there was a 
+          network connectivity issue
+          4a. 1a Online Gallery System indicates in the error message that the 
+                 connectivity issue is caused by a problem on the gallery's server's end
+          4a. 1b Online Gallery System indicates in the error message that the 
+                 connectivity issue is caused by a problem on the user's end
+5a. Online Gallery System fails to upload the user's newly added artwork to the 
+    gallery's catalog
+    5a. 1 Online Gallery System waits for a short moment and then tries to upload it 
+          once again till the moment the artwork is successfully displayed
