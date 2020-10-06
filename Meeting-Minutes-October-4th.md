@@ -23,5 +23,31 @@
 * * Agreed on using this tool to make use case diagrams: https://app.diagrams.net/?fbclid=IwAR39NtPGeb8B-U5wMwx6-i16F5BvNb0Uo3aAk0OQT6RseSX9E9PsWCMOE9M
 * * Decided to make 2 different diagrams: 
 * * * The first one mainly focuses on the common use cases between the artist and the customer.
-* * * The second diagram focuses on the customer, such as on his/her experience in the website (sorting, filtering,..). This diagram will also show anything related to the order management.
+* * * The second diagram focuses on the customer, such as on his/her experience in the website (sorting, filtering,..). This diagram will also show anything related to order management.
 * * For both diagrams, we agreed to use a generalization for the artist and the customer to show the use cases that they share.
+
+# Meeting Minutes October 6th
+
+* Attendance: Ahmed Siddiqi, Asmaa Jerroumi, Gurdashan Singh, Ryad Ammar, Vadim Tuchila
+* Chairperson: Vadim Tuchila, Asmaa Jerroumi, Gurdashan Singh, Ryad Ammar
+* Secretary: Ahmad 
+
+**Agenda:**
+1. Make the model with UML LAB.
+2. Modify Use case diagrams and the requirements.
+3. Make the persistence layer using CRUD operations.
+
+
+**Minutes:**
+
+*Domain Model
+* * Implemented the Domain Model using UML lab.
+* * Took out the chat message system from the model
+* * Added Notification handler for logging out purpose after inactivity
+
+* Discussed all the requirements:
+* * Changed the user requirement by adding a nonfunctional requirement.
+* * changed the Use case diagram by omitting the chat message function.
+
+* Making use case diagrams:
+* * Edited the Use case diagram to take out the chat message functionality.
