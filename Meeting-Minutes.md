@@ -1,4 +1,4 @@
-
+### October 4th, 2020
 * Attendance: Ahmed Siddiqi, Asmaa Jerroumi, Gurdashan Singh, Ryad Ammar, Vadim Tuchila
 * Chairperson: Vadim Tuchila
 * Secretary: Asmaa Jerroumi
@@ -26,11 +26,31 @@
 * * * The second diagram focuses on the customer, such as on his/her experience in the website (sorting, filtering,..). This diagram will also show anything related to order management.
 * * For both diagrams, we agreed to use a generalization for the artist and the customer to show the use cases that they share.
 
-# Meeting Minutes October 6th
+Action Items:
+* Note the suggestions to modify the model [everyone]
+
+
+### October 5th, 2020
+* Attendance: Ahmed Siddiqi, Asmaa Jerroumi, Gurdashan Singh, Ryad Ammar, Vadim Tuchila
+* Chairperson: Ryad Ammar
+* Secretary: Asmaa Jerroumi
+
+**Agenda:**
+1. Fix the domain model.
+
+**Minutes:**
+
+* Fixed the domain model (all the team members agreed on design decisions)
+
+Action Items:
+* Attend the tutorial and understand the persistence layer and testing
+
+
+### Meeting Minutes October 6th
 
 * Attendance: Ahmed Siddiqi, Asmaa Jerroumi, Gurdashan Singh, Ryad Ammar, Vadim Tuchila
 * Chairperson: Vadim Tuchila, Asmaa Jerroumi, Gurdashan Singh, Ryad Ammar
-* Secretary: Ahmad 
+* Secretary: Ahmad Siddiqi
 
 **Agenda:**
 1. Make the model with UML LAB.
