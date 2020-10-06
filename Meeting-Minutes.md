@@ -77,4 +77,4 @@ Action Items:
 * Heroku setup:
 
 * * Successfully linked the application with the DB.
-* * Successfully deployed the application.
+  
