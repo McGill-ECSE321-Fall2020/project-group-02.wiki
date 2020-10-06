@@ -3,5 +3,5 @@
 
 ## Deliverable 1: 
 
-Use Cases Specifications: https://github.com/McGill-ECSE321-Fall2020/project-group-02/wiki/Specifications-for-the-5-Most-Important-Use-Cases
-Meeting Minutes: https://github.com/McGill-ECSE321-Fall2020/project-group-02/wiki/Meeting-Minutes
+* Use Cases Specifications: https://github.com/McGill-ECSE321-Fall2020/project-group-02/wiki/Specifications-for-the-5-Most-Important-Use-Cases
+* Meeting Minutes: https://github.com/McGill-ECSE321-Fall2020/project-group-02/wiki/Meeting-Minutes
