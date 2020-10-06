@@ -19,6 +19,7 @@ The online art gallery system shall provide the ability for the users to log in 
  *   2.a.2 User accepts and inputs a valid email address for a password reset, the notification handler sends a password reset link is sent to this address.
    * 2.a.3 User accepts and inputs an invalid email address for a password reset, the notification handler does not send an email to this address.
 
+## Author: Asmaa Jerroumi
 **Requirement 2.3**
 
 As a customer, I would like the online art gallery system to provide the ability to buy any art pieces showcased in the online art catalog.
@@ -30,13 +31,13 @@ As a customer, I would like the online art gallery system to provide the ability
 4. User receives a confirmation email and receives or picks up the order.
 
 **Exception Path** 
-1. a. User decides to not buy any art piece and leaves the online art gallery.
-1. b. The user inserts wrong credit card credentials and an error occurs.
-1. b. 1. User tries to reenter the card credentials.
-1. b. 2. User contacts bank to verify if there is any issue with his/her account.
-1. c. The user does not find the desired article in storage.
-1. c. 1. User visits the website at a later time to check if the art piece came back to the inventory.
-1. c. 2. User contacts the gallery to get more information on the desired article.
+* 2.a User decides to not buy any art piece and leaves the online art gallery.
+* 2.b The user inserts wrong credit card credentials and an error occurs.
+* 2.b.1. User tries to reenter the card credentials.
+* 2.b.2. User contacts bank to verify if there is any issue with his/her account.
+* 2.c The user does not find the desired article in storage.
+* 2.c.1. User visits the website at a later time to check if the art piece came back to the inventory.
+* 2.c.1 User contacts the gallery to get more information on the desired article.
 
 
 ## Author: Vadim Tuchila
