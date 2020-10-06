@@ -55,7 +55,9 @@ Action Items:
 **Agenda:**
 1. Make the model with UML LAB.
 2. Modify Use case diagrams and the requirements.
-3. Make the persistence layer using CRUD operations.
+3. Connect the Application with Heroku.
+4. Make the persistence layer using CRUD operations.
+
 
 
 **Minutes:**
@@ -71,3 +73,8 @@ Action Items:
 
 * Making use case diagrams:
 * * Edited the Use case diagram to take out the chat message functionality.
+
+* Heroku setup:
+
+* * Successfully linked the application with the DB.
+* * Successfully deployed the application.
