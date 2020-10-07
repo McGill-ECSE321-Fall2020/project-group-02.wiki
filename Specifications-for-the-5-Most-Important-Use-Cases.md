@@ -1,12 +1,10 @@
-Use Case 4: Browse Artworks
-
 ## Author: Mohamed Ryad Ammar
 **Requirement 1.3**
 
 The online art gallery system shall provide the ability for the users to log in with their username and password or log out of their profile.
 
 **Basic Path** 
-1. User navigates to the online gallery web-site and is welcomed with a login window.
+1. User navigates to the online gallery website and is welcomed with a login window.
 2. The User inputs his/her correct username and password.
 3. Online gallery system redirects the user to the main page of the website.
 4. When done, the User logs out of his profile.
@@ -67,7 +65,7 @@ The online art gallery system shall provide the ability to upload art pieces by 
 ## Author: Ahmad Siddiqi
 **Requirement 1.5**
 
-The online art Gallary system should send an order confirmation within 2 minutes after an order is placed.
+The online art Gallery system should send an order confirmation within 2 minutes after an order is placed.
 
 **Basic Path** 
 1. User navigates to the checkout page and successfully enters their details and pays for their items.
@@ -80,3 +78,20 @@ The online art Gallary system should send an order confirmation within 2 minutes
 1.a.1 A small red text appears under the enter email textbox saying "Email is required"
 1. b. The user enters an invalid email. 
 STILL WORKING ON IT 
+
+## Author: Gurdarshan Singh
+**Requirement 2.0**
+
+As a customer, I would like the online art gallery system to provide the ability to browse the art pieces showcased by all registered artists inside the catalog.
+
+**Basic Path** 
+1. Once logged in, the user is redirected to the main page of the online gallery website.
+2. The User selects his preferred art piece collection to look through depending on what he is looking for.
+3. If a more precise search is required, the User types what he needs in the search bar.
+4. Once directed to the page whether it is by search or collection category, the User scrolls through the options and selects what he wants.
+
+**Exception Path** 
+* 2.a User inputs a search criteria that doesn't match any item present in the catalog.
+ *  2.a.1 User is directed to a page showing the following message: "Could not find what you are looking for.".
+* 2.b User chooses a collection that doesn't contain any items in stock.
+ *  2.b.1 User User is directed to a page showing the following message: "All pieces in this collection are either unavailable or sold out.".
