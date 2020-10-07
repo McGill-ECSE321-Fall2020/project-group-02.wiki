@@ -1,5 +1,3 @@
-Use Case 2: Upload Artwork
-
 Use Case 4: Browse Artworks
 
 ## Author: Mohamed Ryad Ammar
