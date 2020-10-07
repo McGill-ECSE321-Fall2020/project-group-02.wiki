@@ -74,10 +74,10 @@ The online art Gallery system should send an order confirmation within 2 minutes
 4. Lastly, the notification system sends the order summary to the customer to their provided email.
 
 **Exception Path** 
-1. a. User does not enter their email
-1.a.1 A small red text appears under the enter email textbox saying "Email is required"
-1. b. The user enters an invalid email. 
-STILL WORKING ON IT 
+* 1.a User does not enter their email.
+ *  1.a.1 A small red text appears under the enter email textbox saying "Email is required"
+* 2.b One of the text fields of user details is not filled out.
+ *  2.b.1 User gets redirected to the checkout page to enter the missing details.
 
 ## Author: Gurdarshan Singh
 **Requirement 2.0**
