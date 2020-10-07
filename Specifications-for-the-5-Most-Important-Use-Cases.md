@@ -94,4 +94,4 @@ As a customer, I would like the online art gallery system to provide the ability
 * 2.a User inputs a search criteria that doesn't match any item present in the catalog.
  *  2.a.1 User is directed to a page showing the following message: "Could not find what you are looking for.".
 * 2.b User chooses a collection that doesn't contain any items in stock.
- *  2.b.1 User User is directed to a page showing the following message: "All pieces in this collection are either unavailable or sold out.".
+ *  2.b.1 User is directed to a page showing the following message: "All pieces in this collection are either unavailable or sold out.".
