@@ -78,3 +78,46 @@ Action Items:
 
 * * Successfully linked the application with the DB.
   
+
+
+### Meeting Minutes October 7th
+
+* Attendance: Ahmed Siddiqi, Asmaa Jerroumi, Gurdashan Singh, Ryad Ammar, Vadim Tuchila
+* Chairperson: Gurdashan Singh, Ryad Ammar
+* Secretary: Asmaa Jerroumi
+
+**Agenda:**
+1. Fix the deployment on Heroku
+2. Start the persistence testing
+
+
+**Minutes:**
+
+*Domain Model
+* * Changed the domain model for second time with UML Lab
+* * No compilation errors
+
+* Deployment on Heroku worked and Travis CI builds successfully.
+* * However, the application does not run and local host does not run either.
+
+
+
+### Meeting Minutes October 8th
+
+* Attendance: Ahmed Siddiqi, Asmaa Jerroumi, Gurdashan Singh, Ryad Ammar, Vadim Tuchila
+* Chairperson: Ryad Ammar
+* Secretary: Asmaa Jerroumi
+
+**Agenda:**
+1. Fix Heroku deployment
+2. Fix Domain model
+
+
+
+**Minutes:**
+
+*Domain Model
+* * Associations were erroneous, so we had to re-do the domain model.
+
+  
+  
