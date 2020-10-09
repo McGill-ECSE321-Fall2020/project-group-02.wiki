@@ -1,5 +1,5 @@
 ### October 4th, 2020
-* Attendance: Ahmed Siddiqi, Asmaa Jerroumi, Gurdashan Singh, Ryad Ammar, Vadim Tuchila
+* Attendance: Ahmad Siddiqi, Asmaa Jerroumi, Gurdashan Singh, Ryad Ammar, Vadim Tuchila
 * Chairperson: Vadim Tuchila
 * Secretary: Asmaa Jerroumi
 
@@ -31,7 +31,7 @@ Action Items:
 
 
 ### October 5th, 2020
-* Attendance: Ahmed Siddiqi, Asmaa Jerroumi, Gurdashan Singh, Ryad Ammar, Vadim Tuchila
+* Attendance: Ahmad Siddiqi, Asmaa Jerroumi, Gurdashan Singh, Ryad Ammar, Vadim Tuchila
 * Chairperson: Ryad Ammar
 * Secretary: Asmaa Jerroumi
 
@@ -48,7 +48,7 @@ Action Items:
 
 ### Meeting Minutes October 6th
 
-* Attendance: Ahmed Siddiqi, Asmaa Jerroumi, Gurdashan Singh, Ryad Ammar, Vadim Tuchila
+* Attendance: Ahmad Siddiqi, Asmaa Jerroumi, Gurdashan Singh, Ryad Ammar, Vadim Tuchila
 * Chairperson: Vadim Tuchila, Asmaa Jerroumi, Gurdashan Singh, Ryad Ammar
 * Secretary: Ahmad Siddiqi
 
@@ -83,7 +83,7 @@ Action Items:
 ### Meeting Minutes October 7th
 
 * Attendance: Ahmed Siddiqi, Asmaa Jerroumi, Gurdashan Singh, Ryad Ammar, Vadim Tuchila
-* Chairperson: Gurdashan Singh, Ryad Ammar
+* Chairperson: Gurdashan Singh, Ryad Ammar, Ahmad Siddiqi
 * Secretary: Asmaa Jerroumi
 
 **Agenda:**
@@ -105,7 +105,7 @@ Action Items:
 ### Meeting Minutes October 8th
 
 * Attendance: Ahmed Siddiqi, Asmaa Jerroumi, Gurdashan Singh, Ryad Ammar, Vadim Tuchila
-* Chairperson: Ryad Ammar
+* Chairperson: Ryad Ammar, Ahmad Siddiqi, Gurdashan Singh
 * Secretary: Asmaa Jerroumi
 
 **Agenda:**
