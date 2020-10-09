@@ -120,4 +120,19 @@ Action Items:
 * * Associations were erroneous, so we had to re-do the domain model.
 
   
-  
+  ### Meeting Minutes October 9th
+
+* Attendance: Ahmed Siddiqi, Asmaa Jerroumi, Gurdashan Singh, Ryad Ammar, Vadim Tuchila
+* Chairperson: Ryad Ammar, Ahmad Siddiqi, Gurdashan Singh
+* Secretary: Asmaa Jerroumi
+
+**Agenda:**
+1. Make the persistence
+2. Test the persistence
+
+
+
+**Minutes:**
+
+*Domain Model
+* * We are having issues with the JPA annotations according to the TA. Unfortunately, we still cannot figure out how to fix them. This is also causing issues with the unit testing of the persistence layer that are not passing.
