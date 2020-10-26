@@ -6,7 +6,7 @@
 * Use Cases Specifications: https://github.com/McGill-ECSE321-Fall2020/project-group-02/wiki/Specifications-for-the-5-Most-Important-Use-Cases
 * Meeting Minutes: https://github.com/McGill-ECSE321-Fall2020/project-group-02/wiki/Meeting-Minutes
 
-## Explanation of the Domain Model:
+## Domain Model Description and Explanation:
 At the development stage consisting of the creation of the domain model for the art gallery, a multitude of both minor and major design decisions were undertaken by the team mainly during organized team meetings. Overall, the main concept of the application englobes an online marketplace for the local gallery's artworks where any local artist can register to the site and upload his/her creations (art pieces) to the art gallery's online catalog. Subsequently, a registered customer on the gallery's website can make the decision to add the local artist's artwork from the online catalog to their shopping cart and, afterward, continue with the process of choosing their desired delivery method and completing the online payment process using their payment credentials like credit card details or their Paypal account to complete the order of the art piece. Ultimately, the customer that has bought the art piece(s) receives a notification by email that includes the purchase receipt and the expected delivery date of the artwork(s).
 
 As a starting point, the team judged that the use of the shopping cart would allow the customer to dynamically add art pieces to their desired list of items without having to checkout immediately which adds to the convenience of navigating the site for the ordinary customer.
