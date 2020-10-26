@@ -32,6 +32,7 @@ Among other software testing activities, the team regularly organizes meetings t
 
 
 ## Coverage Results
+(To be updated throughout the testing process)
 
 
 
