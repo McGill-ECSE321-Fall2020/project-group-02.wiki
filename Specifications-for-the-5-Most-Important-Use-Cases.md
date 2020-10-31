@@ -1,3 +1,9 @@
+## Use Diagram 1
+![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/Diagram%201.png?raw=true)
+## Use Diagram 2
+![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/Diagram%202.png?raw=true)
+
+
 ## Author: Mohamed Ryad Ammar
 **Requirement 1.3**
 
