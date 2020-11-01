@@ -28,11 +28,17 @@ When it comes to unit testing, a team decision was made to implement the unit te
 * Create an admin (service provider) for the art gallery
 
 ## Additional Quality Assurance Procedures
-Among other software testing activities, the team regularly organizes meetings that play the role of evaluating the code written by another member of the team with a conceptual goal of solving the problems encountered during the development process. Such code review sessions not only allow members to explore coding techniques of their colleagues in order to improve on their own programming methods, but to also employ the art of effective communication and team collaboration to resolve any issues that stagnate the overall project operations.
+Among other software testing activities, the team regularly organizes meetings that play the role of evaluating the code written by another member of the team with a conceptual goal of solving the problems encountered during the development process. Such code review sessions not only allow members to explore coding techniques of their colleagues in order to improve on their own programming methods but to also employ the art of effective communication and team collaboration to resolve any issues that stagnate the overall project operations.
 
 
 ## Coverage Results
-(To be updated throughout the testing process)
+### Service Layer Coverage
+
+
+
+### Model Coverage
+
+
 
 
 
