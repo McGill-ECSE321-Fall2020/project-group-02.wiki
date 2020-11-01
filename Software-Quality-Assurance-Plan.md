@@ -33,10 +33,12 @@ Among other software testing activities, the team regularly organizes meetings t
 
 ## Coverage Results
 ### Service Layer Coverage
+![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/Service_Layer_Test_Coverage.png?raw=true)
 
 
 
 ### Model Coverage
+![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/Service_Layer_Test_Model_Coverage.png?raw=true)
 
 
 
