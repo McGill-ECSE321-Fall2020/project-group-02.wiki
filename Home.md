@@ -4,6 +4,7 @@ The main scope of this application is to provide the local artists the possibili
 
 ## Deliverable 2: 
 
+* Software Quality Assurance Report: https://github.com/McGill-ECSE321-Fall2020/project-group-02/wiki/Software-Quality-Assurance-Plan
 * Design Decisions: https://github.com/McGill-ECSE321-Fall2020/project-group-02/wiki/Deliverable-2-Design-Decisions
 * Meeting Minutes: https://github.com/McGill-ECSE321-Fall2020/project-group-02/wiki/Deliverable-2-Meeting-Minutes
 
