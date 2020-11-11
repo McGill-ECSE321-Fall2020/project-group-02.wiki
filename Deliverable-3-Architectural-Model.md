@@ -20,4 +20,13 @@ This page displays all of the items present in the collection that the user sele
 This page displays all the items that are present in the user's cart. Each item is displayed with the following: picture of the artwork, name of the artwork, the price, the quantity and the total for that item. It is possible to navigate to the collections page and the profile page from it. At the bottom, there is a checkout button in order to proceed to the checkout page.
 
 ### Checkout Page
+In this page, the user selects his preferred delivery method and payment card. It displays the subtotal, the taxes and then the total of the order. From there, the user can click on the arrow to complete the transaction or click on cancel in order to go back to the shopping cart page.
+
+### Profile Page
+This page displays all of the users information: username, email, password, address and payment credentials. The user has two options: proceed to the collections page or to the edit page.
+
+### Edit Page
+In this page, the user has the option to change his address or to update his payment credentials. Once the changes have been made, the user can submit the changes and it will bring him back to the profile page.
+
+### Create Collection Page
 
