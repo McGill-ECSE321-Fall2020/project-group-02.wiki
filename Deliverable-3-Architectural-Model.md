@@ -1,2 +1,23 @@
 ## Architecture Model
 ![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/Architectural%20Model.png?raw=true)
+Description: Our system uses a layered architecture design pattern where each layer either provides services for the layer above it and/or uses services from the layer below it. This pattern allows us to logically split our project into frontend, backend and persistence layers which will allow us to change the individual layers if needed. For instance, developing a new android frontend will be easier.
+
+# Frontend
+
+### Sign up Page
+This is the first page and here the user can create his account using information such as username, email, password, address and roles. If the user already has an account, he has the option to proceed directly to the login page.
+
+### Login Page
+In this page, the user inputs his username and his password. If he logs in successfully, he will be redirected to the collections page.
+
+### Collections Page
+In this page, the user gets shown all of the different collections present in our gallery. He can choose one specific collection of his choice and navigate to the corresponding items page. He also has the option to go to his shopping cart and his profile page from the header.
+
+### Items Page
+This page displays all of the items present in the collection that the user selected. Each item is displayed with the following: picture of the artwork, name of the artwork, name of the artist, price and an option to add it to their shopping cart. From this page, it is possible to go to the shopping cart, the profile page and the collections page through the navigation bar.
+
+### Shopping Cart Page
+This page displays all the items that are present in the user's cart. Each item is displayed with the following: picture of the artwork, name of the artwork, the price, the quantity and the total for that item. It is possible to navigate to the collections page and the profile page from it. At the bottom, there is a checkout button in order to proceed to the checkout page.
+
+### Checkout Page
+
