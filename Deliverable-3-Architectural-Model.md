@@ -42,3 +42,39 @@ The Backend provides services to the frontend through RESTful services. RESTful 
 The Rest Controller will execute all of the GET, POST, PUT, and DELETE requests from the frontend by mapping them to methods which in turn call the service layer.
 
 ## Business Services
+
+### Login/Logout
+If the user credentials match that of an existing user, he will login successfully and his isLoggedIn attribute will be updated to true.
+
+### Register Profile
+The user inputs his username, email, password, address and payment credential which effectively creates a new user in the system using that information.
+
+### Update Profile
+The user inputs his new address or payment credential and this change is saved in the database.
+
+### Browse Art Catalog
+The user can look through all of the collections and items present in the gallery.
+
+### Buy/Sell Artwork
+The user can buy all of the artwork present in his shopping cart through checkout.
+
+### Upload Artwork
+An artist can upload his artwork in the gallery by providing the name, description, dimensions, create date, price, collection name and image.
+
+### Choose Delivery
+Once at the checkout, the user can choose between two options: Home Delivery or In-Store Pickup.
+
+### Add to Shopping Cart
+Once the user finds an item he likes, he can add the item to his shopping cart by a click of a button.
+
+### Filter Artwork
+The items can be filtered by price, artist or collection.
+
+### Sort Artwork
+The items can be sorted by price. It can be done in ascending or descending order.
+
+### Manage Inventory
+The admin can decide to create a new collection in the gallery and delete an item from the gallery.
+
+# Persistence
+It contains all of our model classes that are associated to a specific Heroku Database. They can be retrieved or saved. It communicates with the Backend with the use of CRUD repositories.
