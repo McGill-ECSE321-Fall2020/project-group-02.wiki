@@ -29,4 +29,16 @@ This page displays all of the users information: username, email, password, addr
 In this page, the user has the option to change his address or to update his payment credentials. Once the changes have been made, the user can submit the changes and it will bring him back to the profile page.
 
 ### Create Collection Page
+This page is only accessible to the admin of the gallery. The option to access this page will be shown in the navigation bar only if you are the admin. Once redirected to this page, the admin can create a collection by giving it a name, a description and an image. After publishing the collection, he will be redirected to the collections page.
 
+### Upload Artwork Page
+This page is only accessible to artists. The option to access this page will be shown in the navigation bar only if you are an artist. Once redirected to this page, the artist can upload his artwork by giving it a name, a description, the dimensions, the creation date, the price, the collection name and a picture of the item. After creating the item, he will be redirected to the collections page.
+
+
+# Backend
+The Backend provides services to the frontend through RESTful services. RESTful API methods in the Rest controller call methods in the service layer, which communicates with the Persistence layer. The controller will only access the DTO layer.
+
+## Rest Controller
+The Rest Controller will execute all of the GET, POST, PUT, and DELETE requests from the frontend by mapping them to methods which in turn call the service layer.
+
+## Business Services
