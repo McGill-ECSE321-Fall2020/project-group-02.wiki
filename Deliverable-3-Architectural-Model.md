@@ -1,7 +1,8 @@
 ## Architecture Model
 ![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/Architectural%20Model.png?raw=true)
 
-Description: Our system uses a layered architecture design pattern where each layer either provides services for the layer above it and/or uses services from the layer below it. This pattern allows us to logically split our project into frontend, backend and persistence layers which will allow us to change the individual layers if needed. For instance, developing a new android frontend will be easier.
+**Description:**
+Our system uses a layered architecture design pattern where each layer either provides services for the layer above it and/or uses services from the layer below it. This pattern allows us to logically split our project into frontend, backend and persistence layers which will allow us to change the individual layers if needed. For instance, developing a new android frontend will be easier.
 
 # Frontend
 
