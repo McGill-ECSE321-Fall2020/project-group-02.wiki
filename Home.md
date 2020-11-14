@@ -14,7 +14,7 @@ The main scope of this application is to provide the local artists the possibili
 
 ## Deliverable 3: 
 
-* Design Decisions: 
+* Design Decisions: https://github.com/McGill-ECSE321-Fall2020/project-group-02/wiki/Deliverable-3-Architectural-Model
 * Meeting Minutes: 
 
 
