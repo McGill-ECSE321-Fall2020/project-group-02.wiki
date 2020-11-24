@@ -17,6 +17,11 @@ The main scope of this application is to provide the local artists the possibili
 * Design Decisions: https://github.com/McGill-ECSE321-Fall2020/project-group-02/wiki/Deliverable-3-Architectural-Model
 * Meeting Minutes: https://github.com/McGill-ECSE321-Fall2020/project-group-02/wiki/Deliverable-3-Meeting-Minutes
 
+## Deliverable 4: 
+
+* User Documentation: 
+* Meeting Minutes: 
+
 
 ## Domain Model Description and Explanation:
 At the development stage consisting of the creation of the domain model for the art gallery, a multitude of both minor and major design decisions were undertaken by the team mainly during organized team meetings. Overall, the main concept of the application englobes an online marketplace for the local gallery's artworks where any local artist can register to the site and upload his/her creations (art pieces) to the art gallery's online catalog. Subsequently, a registered customer on the gallery's website can make the decision to add the local artist's artwork from the online catalog to their shopping cart and, afterward, continue with the process of choosing their desired delivery method and completing the online payment process using their payment credentials like credit card details or their Paypal account to complete the order of the art piece. Ultimately, the customer that has bought the art piece(s) receives a notification by email that includes the purchase receipt and the expected delivery date of the artwork(s).
