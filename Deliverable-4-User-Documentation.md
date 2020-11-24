@@ -12,7 +12,7 @@ If you are already registered, click on the sign-in option in the bottom right o
 Note to the manager of the Art Gallery: please enter your assigned Username (AhmadSiddiqi) and password (abcABC123). 
 
 **ADD SCREENSHOT OF SIGNIN PAGE**
-
+# 
 
 ### For our artists:
 Once you login, you will be directed to the the catalog page with all the collections. In the header, you have the option to visit your profile, by clicking the profile tab. 
@@ -31,6 +31,7 @@ If you decide to change your profile information, you will be redirected to the 
 
 Finally, you also have the option to logout from your account in the header of the catalog page.
 
+# 
 ### For our customers:
 Once you login, you will be directed to the catalog page that contains all the collections. 
 
@@ -46,10 +47,15 @@ You can consult your shopping cart at any moment, from where you can remove any 
 
 Once you are done shopping, you can checkout from your shopping cart and choose your preferred delivery method.
 
+# 
+
 ### For the manager of the Art Gallery:
 
 The manager of the Art Gallery will also be prompted to the catalog page. The manager has the option to create and delete a collection in the header of the web page, as shown below:
 
+**ADD SCREENSHOT OF CREATE COLLECTION**
+
+***
 
 # Android App
 
