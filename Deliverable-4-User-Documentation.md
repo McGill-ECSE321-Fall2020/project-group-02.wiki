@@ -32,11 +32,45 @@ If you decide to change your profile information, you will be redirected to the 
 Finally, you also have the option to logout from your account in the header of the catalog page.
 
 ### For our customers:
-Once you login, you will be directed
+Once you login, you will be directed to the catalog page that contains all the collections. 
+
+**ADD COLLECTIONS PAGE**
+
+You have the option to check your profile by clicking on the Profile tab in the header. If you plan on buying an artwork, please edit your profile to add  your payment credentials. You can go back to the catalog page by clicking "Visit our catalog", where you can choose the collection of your interest. Once you choose your desired collection, you will de directed to the collection page that contains all the art pieces. You can add any number of items into your shopping cart. 
+
+**ADD ITEMS PAGE**
+
+You can consult your shopping cart at any moment, from where you can remove any art piece. 
+
+**ADD SHOPING CART PAGE**
+
+Once you are done shopping, you can checkout from your shopping cart and choose your preferred delivery method.
 
 ### For the manager of the Art Gallery:
-create/delete collection
+
+The manager of the Art Gallery will also be prompted to the catalog page. The manager has the option to create and delete a collection in the header of the web page, as shown below:
 
 
 # Android App
 
+The Colibri Art Gallery Android Application is only designated to our customers, since it is more practical for our artists and manager to perform their activities on our website with a larger screen. Please note that the costumer must signup in our website before using our mobile app.
+
+When the user starts the mobile app, he shall enter his credentials (username and password).
+
+**ADD SCREENSHOT OF LOGIN**
+
+The customer will be prompted to the various collections. The user can then choose a collection of his interest.
+
+**ADD SCREENSHOT OF COLLECTIONS**
+
+Once the user chooses a collection, he will be prompted to the page with the art pieces that are part of the chosen collection.
+
+**ADD SCREENSHOT OF ITEMS**
+
+The customer can also consult his shopping cart at any moment in order to remove an item for instance. 
+
+**ADD SCREENSHOT OF SHOPPING CART**
+
+Once the customer finishes shopping, he can checkout from the checkout page.
+
+**ADD SCREENSHOT OF CHECKOUT**
