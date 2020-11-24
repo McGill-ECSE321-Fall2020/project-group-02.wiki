@@ -9,7 +9,7 @@ When you start the web application, you will first see a sign-up page. If it is 
 
 
 If you are already registered, click on the sign-in option in the bottom right of the sign-up page. Enter your username and email address as shown below.
-Note to the manager of the Art Gallery: please enter your assigned Username (AhmadSiddiqi) and email address (ahmad.siddiqi@hotmail.com). 
+Note to the manager of the Art Gallery: please enter your assigned Username (AhmadSiddiqi) and password (abcABC123). 
 
 **ADD SCREENSHOT OF SIGNIN PAGE**
 
