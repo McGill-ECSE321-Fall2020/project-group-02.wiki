@@ -1,4 +1,4 @@
-# Welcome to Colibri, your local Art Gallery! 
+# Welcome to Colibri, your local online Art Gallery! 
 This Wiki page contains the user documentation for the web application and the mobile app.
 
 # Web Application
