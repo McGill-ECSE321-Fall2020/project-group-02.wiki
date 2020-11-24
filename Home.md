@@ -19,7 +19,7 @@ The main scope of this application is to provide the local artists the possibili
 
 ## Deliverable 4: 
 
-* User Documentation: 
+* User Documentation: https://github.com/McGill-ECSE321-Fall2020/project-group-02/wiki/Deliverable-4-User-Documentation
 * Meeting Minutes: https://github.com/McGill-ECSE321-Fall2020/project-group-02/wiki/Deliverable-4-Meeting-Minutes
 
 
