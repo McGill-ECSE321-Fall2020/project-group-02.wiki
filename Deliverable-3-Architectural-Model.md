@@ -6,6 +6,15 @@ Our system uses a layered architecture design pattern where each layer either pr
 
 # Frontend
 
+### Service provider 
+Username: Ahmad Siddiqi
+Password: abcABC123
+Only he can create the collections as he acts as a manager of the art gallery
+
+Artists can upload artwork and customers can browse through artworks as well as buy artworks using the checkout option. 
+
+
+
 ### Sign up Page
 This is the first page and here the user can create his account using information such as username, email, password, address and roles. If the user already has an account, he has the option to proceed directly to the login page.
 
