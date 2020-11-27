@@ -73,7 +73,7 @@ Once the user chooses a collection, he will be prompted to the page with the art
 
 **ADD SCREENSHOT OF ITEMS**
 
-The customer can also consult his shopping cart at any moment in order to remove an item for instance. 
+The customer can also consult his shopping cart at any moment and proceed to checkout. 
 
 **ADD SCREENSHOT OF SHOPPING CART**
 
