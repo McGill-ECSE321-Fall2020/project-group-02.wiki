@@ -75,22 +75,22 @@ The manager of the Art Gallery will also be prompted to the catalog page. The ma
 
 The Colibri Art Gallery Android Application is only designated for our customers since it is more practical for our artists and manager to perform their activities on our website with a larger screen. Please note that the customer must signup on our website before using our mobile app. Only then will he or she be able to login inside the android app.
 
-When the user starts the mobile app, he shall enter his credentials (username and password).
+When the user starts the mobile app, he shall enter his credentials (username and password). For demonstration purposes, use Username: Customer123 and Password: Customer123
 
-**ADD SCREENSHOT OF LOGIN**
+![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/LoginPage_Android.PNG?raw=true)
 
 The customer will be prompted to the various collections. The user can then choose a collection of his interest.
 
-**ADD SCREENSHOT OF COLLECTIONS**
+![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/CollectionsPage_Android.PNG?raw=true)
 
 Once the user chooses a collection, he will be prompted to the page with the art pieces that are part of the chosen collection.
 
-**ADD SCREENSHOT OF ITEMS**
+![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/ItemsPage_Android.PNG?raw=true)
 
 The customer can also consult his shopping cart at any moment and proceed to checkout. 
 
-**ADD SCREENSHOT OF SHOPPING CART**
+![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/ShoppingCartPage_Android.PNG?raw=true)
 
 Once the customer finishes shopping, he can checkout from the checkout page.
 
-**ADD SCREENSHOT OF CHECKOUT**
+![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/CheckoutPage_Android.PNG?raw=true)
