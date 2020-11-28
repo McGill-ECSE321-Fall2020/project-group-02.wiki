@@ -6,6 +6,7 @@ This Wiki page contains the user documentation for the web application and the m
 When you start the web application, you will first see a sign-up page. If it is your first time visiting our website, please register by entering your information, as shown in the screenshot below. If you are an artist and would like to upload your outstanding artwork pieces, please select the Artist option. If you would like to visit our catalog, please select the Customer option.
 
 **ADD SCREENSHOT OF SIGNUP PAGE**
+![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/SignUp.PNG?raw=true)
 
 
 If you are already registered, click on the sign-in option in the bottom right of the sign-up page. Enter your username and email address as shown below.
