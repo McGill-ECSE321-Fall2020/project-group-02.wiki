@@ -10,6 +10,8 @@ When you start the web application, you will first see a sign-up page. If it is 
 
 If you are already registered, click on the sign-in option in the bottom right of the sign-up page. Enter your username and email address as shown below.
 Note to the manager of the Art Gallery: please enter your assigned Username (Ahmad Siddiqi) and password (abcABC123). 
+In order to login as a customer use Username: Customer123 and password: Customer123
+In order to login as an Artist use Username: Artist123 and password: Aritist123
 
 
 ![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/login.PNG?raw=true)
