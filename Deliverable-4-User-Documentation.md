@@ -1,4 +1,6 @@
-# Welcome to Colibri, your local online Art Gallery! 
+## Please, read this documentation before attempting to run the app.
+
+# Welcome to Kolibri, your local online Art Gallery! 
 This Wiki page contains the user documentation for the web application and the mobile app.
 # Web Application
 
@@ -8,9 +10,9 @@ When you start the web application, you will first see a sign-up page. If it is 
 
 
 If you are already registered, click on the sign-in option in the bottom right of the sign-up page. Enter your username and email address as shown below.
-Note to the manager of the Art Gallery: please enter your assigned Username (Ahmad Siddiqi) and password (abcABC123). 
-In order to login as a customer use Username: Customer123 and password: Customer123.
-In order to login as an Artist use Username: Artist123 and password: Artist123
+Note to the manager of the Art Gallery: please enter your assigned Username (Ahmad Siddiqi) and password (abcABC123) if you wish to create new collections.
+In order to login as a customer and be able to purchase artworks, use Username: Customer123 and password: Customer123.
+In order to login as an Artist and be able to upload new artwork, use Username: Artist123 and password: Artist123
 
 
 ![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/login.PNG?raw=true)
@@ -71,7 +73,7 @@ The manager of the Art Gallery will also be prompted to the catalog page. The ma
 
 # Android App
 
-The Colibri Art Gallery Android Application is only designated to our customers, since it is more practical for our artists and manager to perform their activities on our website with a larger screen. Please note that the costumer must signup in our website before using our mobile app.
+The Colibri Art Gallery Android Application is only designated for our customers since it is more practical for our artists and manager to perform their activities on our website with a larger screen. Please note that the customer must signup on our website before using our mobile app. Only then will he or she be able to login inside the android app.
 
 When the user starts the mobile app, he shall enter his credentials (username and password).
 
