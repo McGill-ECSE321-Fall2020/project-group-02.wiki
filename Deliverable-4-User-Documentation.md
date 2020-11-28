@@ -77,15 +77,15 @@ The Colibri Art Gallery Android Application is only designated for our customers
 
 When the user starts the mobile app, he shall enter his credentials (username and password). For demonstration purposes, use Username: Customer123 and Password: Customer123
 
-![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/LoginPage_Android.PNG?raw=true)
+![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/LoginPage_Android.png?raw=true)
 
 The customer will be prompted to the various collections. The user can then choose a collection of his interest.
 
-![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/CollectionsPage_Android.PNG?raw=true)
+![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/CollectionsPage_Android.png?raw=true)
 
 Once the user chooses a collection, he will be prompted to the page with the art pieces that are part of the chosen collection.
 
-![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/ItemsPage_Android.PNG?raw=true)
+![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/ItemsPage_Android.png?raw=true)
 
 The customer can also consult his shopping cart at any moment and proceed to checkout. 
 
@@ -93,4 +93,4 @@ The customer can also consult his shopping cart at any moment and proceed to che
 
 Once the customer finishes shopping, he can checkout from the checkout page.
 
-![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/CheckoutPage_Android.PNG?raw=true)
+![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/CheckoutPage_Android.png?raw=true)
