@@ -13,22 +13,25 @@ If you are already registered, click on the sign-in option in the bottom right o
 Note to the manager of the Art Gallery: please enter your assigned Username (Ahmad Siddiqi) and password (abcABC123). 
 
 **ADD SCREENSHOT OF SIGNIN PAGE**
-# 
+![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/login.PNG?raw=true)
 
 ### For our artists:
 Once you login, you will be directed to the the catalog page with all the collections. In the header, you have the option to visit your profile, by clicking the profile tab. 
 
 **ADD PROFILE PAGE**
+![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/profile.PNG?raw=true)
 
 
 You can also edit your profile, which will allow you to change your address only, as shown below.
 
 **ADD EDIT PAGE**
+![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/edit.PNG?raw=true)
 
 
 If you decide to change your profile information, you will be redirected to the your profile page with your new information. Then, you could be redirected to our catalog by clicking "Visit Catalog". In the header, you also have the option to upload an artwork, where you can enter the information about the art piece. Please note that for the artwork to be part of a collection, the collection name should match one that already exists.
 
 **ADD UPLOAD ARTWORK PAGE**
+![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/uploadArt.PNG?raw=true)
 
 Finally, you also have the option to logout from your account in the header of the catalog page.
 
@@ -37,14 +40,20 @@ Finally, you also have the option to logout from your account in the header of t
 Once you login, you will be directed to the catalog page that contains all the collections. 
 
 **ADD COLLECTIONS PAGE**
+![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/homepage(collectionPage).PNG?raw=true)
+
+
 
 You have the option to check your profile by clicking on the Profile tab in the header. If you plan on buying an artwork, please edit your profile to add  your payment credentials. You can go back to the catalog page by clicking "Visit our catalog", where you can choose the collection of your interest. Once you choose your desired collection, you will de directed to the collection page that contains all the art pieces. You can add any number of items into your shopping cart. 
 
 **ADD ITEMS PAGE**
+![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/itemPage.PNG?raw=true)
+
 
 You can consult your shopping cart at any moment, from where you can remove any art piece. 
 
 **ADD SHOPING CART PAGE**
+![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/shoppingCart.PNG?raw=true)
 
 Once you are done shopping, you can checkout from your shopping cart and choose your preferred delivery method.
 
@@ -55,6 +64,7 @@ Once you are done shopping, you can checkout from your shopping cart and choose 
 The manager of the Art Gallery will also be prompted to the catalog page. The manager has the option to create and delete a collection in the header of the web page, as shown below:
 
 **ADD SCREENSHOT OF CREATE COLLECTION**
+![alt text](https://github.com/McGill-ECSE321-Fall2020/project-group-02/blob/master/images/createCollection.PNG?raw=true)
 
 ***
 
